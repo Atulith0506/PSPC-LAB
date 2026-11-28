@@ -1,0 +1,16 @@
+/* Print all numbers from 1 to n */
+#include <stdio.h>
+
+int main(void) {
+    int n, i;
+
+    printf("Enter the value of n: ");
+    scanf("%d", &n);
+
+    for (i = 1; i <= n; i++) {
+        printf("%d ", i);
+    }
+
+    printf("\n");
+    return 0;
+}
