@@ -1,0 +1,12 @@
+
+#include <stdio.h>
+
+int main(void) {
+    char str[100];
+
+    printf("Enter a string (no spaces): ");
+    if (scanf("%99s", str) != 1) return 1;
+
+    printf("The string is: %s\\n", str);
+    return 0;
+}

@@ -1,0 +1,16 @@
+
+#include <stdio.h>
+
+int main(void) {
+    char str[100];
+    int i, length = 0;
+
+    printf("Enter a string (no spaces): ");
+    if (scanf("%99s", str) != 1) return 1;
+
+    for (i = 0; str[i] != '\\0'; i++)
+        length++;
+
+    printf("%d is the length of the string.\\n", length);
+    return 0;
+}

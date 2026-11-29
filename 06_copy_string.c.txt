@@ -1,0 +1,14 @@
+
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+    char source[100], destination[100];
+
+    printf("Enter a string (no spaces): ");
+    if (scanf("%99s", source) != 1) return 1;
+
+    strcpy(destination, source);
+    printf("Copied string: %s\\n", destination);
+    return 0;
+}

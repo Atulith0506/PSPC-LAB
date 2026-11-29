@@ -1,0 +1,28 @@
+
+
+#include <stdio.h>
+
+int main(void) {
+    int n, original, digit;
+    int sum = 0;
+
+    printf("Enter a non-negative integer: ");
+    if (scanf("%d", &n) != 1 || n < 0) return 1;
+
+    original = n;
+    do {
+        int factorial = 1;
+        digit = n % 10;
+        for (int i = 1; i <= digit; i++)
+            factorial *= i;
+        sum += factorial;
+        n /= 10;
+    } while (n > 0);
+
+    if (sum == original)
+        printf("%d is a strong number.\\n", original);
+    else
+        printf("%d is not a strong number.\\n", original);
+
+    return 0;
+}
